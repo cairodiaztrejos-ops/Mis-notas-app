@@ -192,7 +192,7 @@ $('save').onclick=()=>{
 $('del').onclick=()=>{if(editing){items=items.filter(x=>x!==editing);persist()}closeSheet();render()};
 $('q').oninput=render;
 /* bloqueo biométrico (solo en la app de Android) */
-const NB=(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())?Capacitor.registerPlugin('NativeBiometric'):null;
+const NB=(window.Capacitor&&typeof Capacitor.registerPlugin==='function'&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())?Capacitor.registerPlugin('NativeBiometric'):null;
 let locked=true,authing=false,lockMsg='';
 function gated(){return !!NB&&locked}
 async function unlock(){

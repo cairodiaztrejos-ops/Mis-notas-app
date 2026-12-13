@@ -3,8 +3,8 @@
 App de notas moderna para Android, con búsqueda, muchas categorías y barras de cristal translúcido. Para guardar de todo en un solo sitio.
 
 <p>
-  <img src="captura1.png" width="240" alt="Lista de notas">
-  <img src="captura2.png" width="240" alt="Tema morado con partículas">
+  <img src="captura-difuminada.png" width="240" alt="Lista de notas">
+  <img src="Screenshot_2026-12-13-22-20-28-74_778a78c17e76fabb6f0fc18d0c0e513f.jpg" width="240" alt="Tema morado con partículas">
 </p>
 
 ## ✨ Qué puedes hacer
